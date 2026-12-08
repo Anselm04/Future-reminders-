@@ -36,3 +36,31 @@ Ongoing professional development, new projects, emerging technologies, career pa
 - Verify licensing/IP, accessibility, privacy, child safety where applicable, certificate claims, and accreditation requirements.
 - Build only verified gaps; qualify with TestLab and Audit before any launch.
 - Manager may later use this roadmap to plan and operate the business subject to owner-approved funding and permissions.
+
+## Bitesy — bite-sized AI coaching and gamified learning reference
+Recorded 2026-12-09. Status: locked as a capability reference within the existing TrillionAI Education initiative; deferred until Identity, TestLab and Audit are completed and independently qualified, followed by the planned ecosystem comparison. This is not approval for a separate product, spending, or live deployment.
+
+Reference: Bitesy: Your Learning Coach (Solovista Limited), described as a Duolingo-style learning experience using short lessons and AI coaching. Treat this as a product-pattern reference, not a claim of partnership or endorsement.
+
+Capabilities to incorporate into TrillionAI Education:
+- Adaptive micro-lessons that break complex subjects into short, sequenced learning sessions.
+- Personal AI tutors that explain concepts, answer questions, adapt to learner level and provide constructive feedback.
+- Gamified daily practice: optional streaks, milestones, points, badges and challenge paths, designed to encourage learning without manipulative engagement.
+- Interactive knowledge checks, spaced revision, practical exercises and project-based challenges.
+- Learner progress dashboards showing mastery, gaps, consistency and next recommended learning steps.
+- Personalised learning pathways across the ten existing professional learning products and their foundation-to-expert levels.
+- AI-generated practice questions and hints, with assessment integrity controls; final competency decisions must rely on defensible assessment evidence, not unverified AI grading alone.
+- Accessibility, learner-controlled reminders, transparent privacy settings and age-appropriate safeguards where relevant.
+
+TrillionAI differentiation:
+- Connect lessons to real engineering environments and practical labs.
+- Use TestLab for independently verified practical assignments and reproducible assessment evidence once qualified.
+- Use Identity for secure learner accounts and Audit for appropriate records and governance.
+- Award internal progress and competency records accurately; do not imply NZQA or other accreditation without formal approval.
+- Offer a seamless path from learn → practise → demonstrate competence → build portfolio → apply skills to real projects.
+
+Implementation guardrails:
+- Integrate these capabilities into the existing TrillionAI Education platform; do not create a duplicate standalone app or product.
+- Validate learner demand, retention, accessibility, educational effectiveness, AI inference costs and sustainable unit economics before implementation.
+- Use metered/prepaid AI allowances, visible usage limits and hard cost ceilings; no unlimited AI usage promises.
+- Build only after the existing core priorities and independent qualification gates are complete, and only with owner-approved funding.
