@@ -16,4 +16,5 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-03 — [Shared engineering memory and cross-product contracts](../references/ecosystem-core-issue-8.md)
 - 2026-12-05 — [Advanced semiconductor lithography and manufacturing R&D](../expansions/advanced-semiconductor-lithography-and-manufacturing.md)
 - 2026-12-07 — [Medicinal Botanical Collection, Ancient Trees of Life and Rongoā Research](../expansions/medicinal-botanical-collection-and-rongoa.md)
+- 2026-12-11 — [TrillionAI BioRegenerative Engineering — Project Elysium](../expansions/project-elysium-biomedical-research.md)
 - Undated / mixed — [Additional conversation-derived reminders](../expansions/additional-conversation-reminders.md)
