@@ -4,6 +4,7 @@ All entries deferred. * Date refers to establishment of source register, not ind
 
 - Undated / mixed — [Additional conversation-derived reminders](../expansions/additional-conversation-reminders.md)
 - 2026-12-05 — [Advanced semiconductor lithography and manufacturing R&D](../expansions/advanced-semiconductor-lithography-and-manufacturing.md)
+- 2026-12-12 — [AppForge customer-owned infrastructure review](../expansions/appforge-customer-owned-infrastructure-review.md)
 - 2026-11-29* — [Autonomous Competitive Intelligence & Customer Pain Point Engine](../expansions/fut-004.md)
 - 2026-11-29* — [Autonomous Customer Acquisition & Agentic Commerce Engine](../expansions/fut-003.md)
 - 2026-11-30 — [Autonomous omnichannel customer engagement and commerce](../references/ecosystem-core-issue-4.md)
