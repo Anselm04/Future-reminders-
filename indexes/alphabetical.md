@@ -15,5 +15,6 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-07 — [Medicinal Botanical Collection, Ancient Trees of Life and Rongoā Research](../expansions/medicinal-botanical-collection-and-rongoa.md)
 - 2026-12-03 — [Shared engineering memory and cross-product contracts](../references/ecosystem-core-issue-8.md)
 - 2026-11-29 — [TLDR strategic intelligence — ecosystem enhancements and qualification references](../references/ecosystem-core-issue-3.md)
+- 2026-12-11 — [TrillionAI BioRegenerative Engineering — Project Elysium](../expansions/project-elysium-biomedical-research.md)
 - 2026-11-29* — [Unified Intelligent Customer Interface & Adaptive Navigation Engine](../expansions/fut-006.md)
 - 2026-11-29* — [Universal Customer Experience & Protection Framework](../expansions/fut-005.md)
