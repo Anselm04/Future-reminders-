@@ -43,7 +43,7 @@ Obtain written confirmation of the legal supplier identity, manufacturer/distrib
 6. Scale only when actual conversion, contribution margin, refund rates, supplier reliability and cash flow meet pre-agreed thresholds.
 
 ## TrillionAI Manager future workflow
-Manager may later research brands and approved distributors, collect supplier evidence, compare RFQs and terms, calculate landed costs and unit economics, draft a business plan, configure an AppForge storefront, coordinate Marketing and Universal Connect fulfilment adapters, and monitor sales, inventory, refunds and supplier performance. Identity governs authorised users and approvals; Secure protects accounts and transactions; Observability monitors operations; Audit preserves financial/compliance evidence; TestLab independently verifies relevant software workflows. Reuse existing ecosystem components; do not create duplicate products.
+Manager may later research brands and approved distributors, collect supplier evidence, compare RFQs and terms, calculate landed costs and unit economics, draft a business plan, configure an AppForge storefront, coordinate Marketing and Universal Connect fulfilment adapters, and monitor sales, inventory, refunds and supplier performance. Identity governs authorised users and approvals; TrillionOS-Security protects accounts and transactions; Observability monitors operations; Audit preserves financial/compliance evidence; TestLab independently verifies relevant software workflows. Reuse existing ecosystem components; do not create duplicate products.
 
 ## Governance and exclusions
 - Owner approval is mandatory before supplier outreach, spending, deposits, stock orders, subscriptions, contracts, advertising commitments or activation.

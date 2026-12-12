@@ -14,7 +14,7 @@ Preserve for later business creation and revenue generation, alongside existing 
 - RFQs, quotation comparison, negotiation, minimum order quantities and contract review; owner approval before spending or contractual commitments.
 - Landed-cost modeling (freight, duties, taxes, insurance, FX), margins, cash flow and risk assessment.
 - Manufacturing oversight, logistics, customs, inventory, sales, fulfilment, returns and replenishment.
-- Manager orchestrates business creation; Universal Connect provides interchangeable supplier/logistics adapters (including optional SourceReady); AppForge storefronts; Marketing demand and acquisition; Secure fraud controls; Identity approvals; Observability monitoring; Ecosystem Core financial governance; TestLab qualification.
+- Manager orchestrates business creation; Universal Connect provides interchangeable supplier/logistics adapters (including optional SourceReady); AppForge storefronts; Marketing demand and acquisition; TrillionOS-Security fraud controls; Identity approvals; Observability monitoring; Ecosystem Core financial governance; TestLab qualification.
 
 ## Guardrails
 Audit existing implementations before engineering; reuse shared capabilities and avoid duplicates. No standalone product, current priority expansion, subscription price reduction, paid service, supplier contact, deployment or expenditure authorized by this reminder. Owner approval required for financial and contractual commitments. Validate data access, licensing, privacy and supplier reliability before integration. This is a deferred roadmap record, not evidence of implemented functionality.

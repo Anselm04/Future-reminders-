@@ -8,7 +8,7 @@ Reference: https://www.genzone.com/ — potential Dubai/UAE and US company forma
 - Compare jurisdictions, entity structures, permitted business activities, trade licences, visa requirements, banking eligibility, tax residency and total setup/renewal costs.
 - Coordinate authorized incorporation, banking, accounting, payroll, recruitment, licensing and renewals through vetted providers and official channels.
 - Produce itemized quotes, recurring obligations, risk assessments and owner approval gates before any expenditure or binding action.
-- Integrate Universal Connect (providers/banking), Identity (authentication and approved verification integrations), Audit (compliance evidence), Secure (documents), AppForge (websites), Marketing (launch).
+- Integrate Universal Connect (providers/banking), Identity (authentication and approved verification integrations), Audit (compliance evidence), TrillionOS-Security (documents), AppForge (websites), Marketing (launch).
 - Support international expansion and subsidiaries as well as customer business formation. No new standalone product.
 
 ## Due diligence

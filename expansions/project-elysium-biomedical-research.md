@@ -25,7 +25,7 @@ Start with interoperable, separately validated medical equipment and data interf
 7. Integrate only validated capabilities and continuously monitor outcomes.
 
 ## Ecosystem dependencies
-AppForge, Identity, TestLab, Secure, Audit, Observability, Universal Connect, TrillionEngine, Manager, Marketing, Education, Elite and autonomous AI research orchestration may contribute after medical-grade qualification. Independent safety hardware, clinical oversight, privacy, auditability, cybersecurity and reproducibility are mandatory.
+AppForge, Identity, TestLab, TrillionOS-Security, Audit, Observability, Universal Connect, TrillionEngine, Manager, Marketing, Education, Elite and autonomous AI research orchestration may contribute after medical-grade qualification. Independent safety hardware, clinical oversight, privacy, auditability, cybersecurity and reproducibility are mandatory.
 
 ## Starting evidence references (revalidate at activation)
 - https://www.nature.com/articles/s41591-019-0675-0 — chronic inflammation and disease; not a universal cause.

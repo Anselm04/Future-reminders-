@@ -15,7 +15,7 @@ Status: Owner-approved, deferred capability benchmarks. Not confirmed implementa
 | 9 | Grok | Reasoning, research, coding | Shared AI infrastructure |
 | 10 | Language Drops | Visual vocabulary, gamified microlearning | Education |
 | 11 | Motion.so | AI motion graphics and video production | Marketing |
-| 12 | Serus | Personal information exposure and privacy protection; capabilities unverified | Secure, Identity |
+| 12 | Serus | Personal information exposure and privacy protection; capabilities unverified | TrillionOS-Security, Identity |
 | 13 | Perplexity | Cited research and information discovery | Manager, Education |
 | 14 | Obsidian | Local knowledge storage, linked notes, knowledge graphs | Manager, shared knowledge infrastructure |
 | 15 | NotebookLM | Source-grounded research, audio learning | Education, Manager |
@@ -42,7 +42,7 @@ Status: Owner-approved, deferred capability benchmarks. Not confirmed implementa
 - Integrate into existing products, including Spatial Studio within AppForge Plus, rather than proliferate standalone products.
 - Prefer modular shared components, provider-independent routing, persistent knowledge, autonomous orchestration, and secure tool integration.
 - Independently verify changes with TestLab; preserve evidence through Audit and monitor through Observability.
-- Enforce Identity and Secure controls, scoped permissions, consent, synthetic-media provenance and human approval for sensitive or irreversible actions.
+- Enforce Identity and TrillionOS-Security controls, scoped permissions, consent, synthetic-media provenance and human approval for sensitive or irreversible actions.
 - Verify provider capabilities, API availability, commercial licensing, privacy, data residency, and operating costs before integration. Do not assume advertised claims are verified. No unauthorized streaming sources or content distribution.
 - Meter third-party and compute costs; avoid unfunded paid infrastructure.
 - Indigenous initiatives must respect community ownership, governance, cultural intellectual property and data sovereignty.
