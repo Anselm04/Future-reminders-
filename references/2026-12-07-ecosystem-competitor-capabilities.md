@@ -5,10 +5,10 @@ Status: DEFERRED — owner-requested future reference. No implementation, deploy
 | Reference | Existing products | Capabilities to evaluate |
 |---|---|---|
 | Snowflake Cortex AI | AppForge, Manager, Universal Connect | Natural-language SQL, governed enterprise retrieval, model routing, data-driven applications and dashboards. Workshop advertised 9 Dec at 4 pm NZDT; verify year and availability. |
-| Reported OpenAI/Anthropic cryptographic discoveries | Secure, Identity, TestLab | Verify primary research and affected algorithms first; crypto inventory, agility, post-quantum migration, mathematical security verification, key rotation and recovery, independent regression testing. Do not assume encryption or Bitcoin is broken. |
-| Elon Musk/Bitcoin social-media claim | Secure | Unverified reference only; verify original statement and technical context, no investment conclusion. |
+| Reported OpenAI/Anthropic cryptographic discoveries | TrillionOS-Security, Identity, TestLab | Verify primary research and affected algorithms first; crypto inventory, agility, post-quantum migration, mathematical security verification, key rotation and recovery, independent regression testing. Do not assume encryption or Bitcoin is broken. |
+| Elon Musk/Bitcoin social-media claim | TrillionOS-Security | Unverified reference only; verify original statement and technical context, no investment conclusion. |
 | Cole Gordon / Closers.io | Manager, Marketing | Sales recruitment, training, lead qualification, appointment scheduling, CRM and performance analytics; verify advertised seven-day guarantee terms. |
-| NinjaOne | Manager, Observability, Secure | Authorized endpoint inventory, patching, remote diagnostics, IT automation, remediation and recovery with approval gates. |
+| NinjaOne | Manager, Observability, TrillionOS-Security | Authorized endpoint inventory, patching, remote diagnostics, IT automation, remediation and recovery with approval gates. |
 | ClickHouse | Observability, Audit, TestLab | High-volume telemetry, evidence analytics, distributed analytics, usage and cost monitoring; evaluate PostgreSQL interoperability and AI gateway capabilities. Benchmark throughput, retention, isolation and total cost before adoption. |
 | Macro | Manager, Universal Connect | Unified inbox, document collaboration, organizational memory, tasks, search, agent workflows and CRDT collaboration. |
 | NVIDIA RTX Spark / PB Tech | TrillionEngine, future hardware and robotics | Evaluate local inference, hardware compatibility, memory, performance, power and cost; no purchase until owner-approved funding. |

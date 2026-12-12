@@ -11,7 +11,7 @@ Recorded 2026-12-07. Deferred until TestLab and Audit are completed and qualifie
 - [Universal Connect](https://github.com/Anselm04/TrillionAI-Universal-Connect/commit/bcbdf3f1198491975666b1163203a872f0504f0d): MCP and device integrations.
 - [TestLab](https://github.com/Anselm04/TrillionAI-TestLab/commit/89b88021d354f98b71522a3d769488b93be633e6): independent verification, patch and recovery testing.
 - [Ecosystem Core](https://github.com/Anselm04/TrillionAI-Ecosystem-Core/commit/6124c13a796b4149eac9bb607d5a9ea3952d0b03): shared policy, workflow and event architecture.
-- Secure and Elite: direct repository access unavailable; see [remaining benchmarks](complxai-kaseya-datto-remaining-benchmarks.md) for endpoint protection, MDM, EDR, backup/recovery and unified enterprise administration. Transfer when accessible.
+- TrillionOS-Security and Elite: direct repository access unavailable; see [remaining benchmarks](complxai-kaseya-datto-remaining-benchmarks.md) for endpoint protection, MDM, EDR, backup/recovery and unified enterprise administration. Transfer when accessible.
 
 ## Activation checklist
 Inventory current code and tests across all products. Compare with vendor capabilities using current verified sources. Classify implemented, partial, missing and not applicable. Avoid duplicate engineering and scope creep. Implement only verified gaps, independently qualify through TestLab and collect Audit evidence. Require owner approval for spending or destructive operations. Preserve tenant isolation, least privilege, rollback, and no live deployment until authorized.

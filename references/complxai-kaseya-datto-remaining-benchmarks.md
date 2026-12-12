@@ -2,7 +2,7 @@
 
 Status: deferred; direct repository access unavailable on 2026-12-07. Transfer to the correct existing repositories when accessible. No new product or repository authorized.
 
-## Secure
+## TrillionOS-Security
 EDR and MDM: authorized endpoint enrollment, device posture, patching, threat detection, containment, signed updates, least privilege, backup integrity and recovery; approval for destructive actions.
 
 ## Elite

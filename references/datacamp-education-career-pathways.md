@@ -20,7 +20,7 @@ Short interactive lessons, career and skill tracks, hands-on coding exercises, p
 10. AI Business Specialist — simulated business creation and operations.
 
 ## Ecosystem learning labs
-AppForge for practical application builds, TestLab for independent project verification, Secure for isolated cybersecurity training, Manager for simulated businesses, Audit for compliance and governance, Education for adaptive learning, AI tutors and assessments. Build verified project portfolios with transparent rubrics. Separate course completion credentials from externally accredited qualifications; seek accreditation only when appropriate.
+AppForge for practical application builds, TestLab for independent project verification, TrillionOS-Security for isolated cybersecurity training, Manager for simulated businesses, Audit for compliance and governance, Education for adaptive learning, AI tutors and assessments. Build verified project portfolios with transparent rubrics. Separate course completion credentials from externally accredited qualifications; seek accreditation only when appropriate.
 
 ## Commercial model
 Retain existing Education roadmap: individual courses, career bundles, all-access subscriptions and corporate licensing; transparent metered prepaid compute and hard spending limits. Validate demand, pricing, accessibility, learning outcomes and unit economics before activation. Review existing capabilities first; implement verified gaps only. Owner approval required for spending or deployment.
