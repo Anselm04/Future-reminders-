@@ -24,6 +24,12 @@ Begin confidential invention recording and patentability screening now, before a
 - Product-specific IP, safety, regulatory and freedom-to-operate assessments completed.
 - Explicit owner approval before Generation 2.0 activation, patent expenditure or external outreach.
 
+## Funded specialist AI engineering workforce — owner direction, 2026-12-16
+After the activation gates are met, fund premium AI subscriptions, business/enterprise plans or metered APIs across multiple providers where justified by measured capability and cost. Benchmark then-current models for architecture, implementation, mathematics, formal verification, cybersecurity, scientific research, multimodal design, optimisation and independent review. Candidate providers include OpenAI/Codex, Anthropic/Claude, xAI/Grok, Google/Gemini, DeepSeek and privately hosted models; no provider or subscription is committed now.
+Use the Generation 1.0 ecosystem to coordinate specialist agents, allocate tasks, preserve checkpoints, verify outputs independently through TestLab and preserve evidence through Audit. Avoid circular assurance, vendor lock-in and unchecked AI consensus. Apply least privilege, contractual confidentiality, training exclusions, retention controls, licensing and data residency review before sharing proprietary material; keep sensitive inventions within approved private environments and privately hosted models where necessary. Use formal tools and independent reviewers rather than treating AI agreement as proof.
+Build Generation 2.0 ground-up in private repositories, using lessons from Generation 1.0 to make stronger architectural decisions, protect eligible inventions and monetise proprietary technology. Reinvest sustainable revenue into Generation 3.0 and subsequent generations, progressively improving technological independence. Preserve customer continuity and independent product isolation.
+No purchases, new active engineering requirements or Generation 2.0 implementation are authorised by this reminder. Funding, qualification and explicit owner approval remain prerequisites.
+
 ## Potential later collaboration
 After commercial establishment and appropriate IP protection, consider approaching Boyd Multerer/Kry10 for exploratory research, formal verification, licensing or commercial partnership. No contact authorized now; no partnership assumed. Protect ownership, independence, confidential information and customer obligations; obtain legal review before sharing nonpublic material. 
 
