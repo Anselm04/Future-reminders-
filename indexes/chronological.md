@@ -22,4 +22,5 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-16 — [MicroCEO — commercial and educational benchmark](../expansions/microceo-commercial-education-reference.md)
 - 2026-12-17 — [AI technology intelligence — 17 December 2026](../expansions/ai-technology-intelligence-2026-12-17.md)
 - 2026-12-19 — [AI product benchmarks — 19 December 2026](../expansions/ai-product-benchmarks-2026-12-19.md)
+- 2026-12-21 — [Simplilearn Microsoft AI Engineer — education and model research benchmark](../expansions/simplilearn-ai-engineering-education-benchmark-2026-12-21.md)
 - Undated / mixed — [Additional conversation-derived reminders](../expansions/additional-conversation-reminders.md)
