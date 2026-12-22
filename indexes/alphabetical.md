@@ -13,6 +13,7 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-11-30 — [Autonomous omnichannel customer engagement and commerce](../references/ecosystem-core-issue-4.md)
 - 2026-11-29* — [Autonomous Revenue & Conversion Optimisation Engine](../expansions/fut-002.md)
 - 2026-11-29* — [Autonomous Website Network & Revenue Engine](../expansions/fut-001.md)
+- 2026-12-22 — [Base44 — connected business knowledge and intelligence benchmark](../expansions/base44-business-knowledge-intelligence-benchmark-2026-12-22.md)
 - 2026-12-01 — [December 1 competitive intelligence — ecosystem engineering enhancements](../references/ecosystem-core-issue-6.md)
 - 2026-12-22 — [Floot MCP — AppForge and Universal Connect competitive benchmark](../expansions/floot-mcp-appforge-competitive-benchmark-2026-12-22.md)
 - 2026-11-29 — [Global wellness, beauty, nutrition and China commerce expansion (includes NZ robotics, manufacturing campus, cleanrooms and workforce academy)](../expansions/global-wellness-beauty-nutrition-and-china-commerce.md)
