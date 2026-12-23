@@ -7,6 +7,7 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-21 — [AI advertising and business automation benchmarks — 21 December 2026](../expansions/ai-advertising-business-automation-benchmarks-2026-12-21.md)
 - 2026-12-19 — [AI product benchmarks — 19 December 2026](../expansions/ai-product-benchmarks-2026-12-19.md)
 - 2026-12-17 — [AI technology intelligence — 17 December 2026](../expansions/ai-technology-intelligence-2026-12-17.md)
+- 2026-12-23 — [AI technology intelligence — 23 December 2026](../expansions/ai-technology-intelligence-2026-12-23.md)
 - 2026-12-12 — [AppForge customer-owned infrastructure review](../expansions/appforge-customer-owned-infrastructure-review.md)
 - 2026-11-29* — [Autonomous Competitive Intelligence & Customer Pain Point Engine](../expansions/fut-004.md)
 - 2026-11-29* — [Autonomous Customer Acquisition & Agentic Commerce Engine](../expansions/fut-003.md)
