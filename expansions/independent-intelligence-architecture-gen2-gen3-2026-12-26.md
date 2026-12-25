@@ -273,4 +273,41 @@ flowchart TD
 
 We do not need to invent a better individual model before engineering a more effective integrated system for particular tasks. Combine model diversity, agent intelligence, deterministic computation, formal verification, persistent knowledge, authorized execution and independent safeguards. Treat superiority as a research hypothesis and test it independently.
 
-All diagrams above are original conceptual GitHub-renderable layouts adapted from the conversation; illustrative external stock imagery is not archived. No measured performance values are available. This is a strategic reminder, not a live repository audit. Existing product engineering and qualification registers govern implementation. Keep Generation 2.0 engineering private from first commit as directed by the existing roadmap. 
+All diagrams above are original conceptual GitHub-renderable layouts adapted from the conversation; illustrative external stock imagery is not archived. No measured performance values are available. This is a strategic reminder, not a live repository audit. Existing product engineering and qualification registers govern implementation. Keep Generation 2.0 engineering private from first commit as directed by the existing roadmap.
+
+## Addendum — Can TrillionAI eventually build something more capable than ChatGPT? (2026-12-26)
+
+Status: LOCKED — deferred, owner-approved archival note. No change to existing activation gates.
+
+Distinguish two objectives: (1) developing an individual foundation model that exceeds ChatGPT's underlying capabilities, and (2) engineering an integrated intelligence system that outperforms ChatGPT or other leading AI systems on selected, measurable tasks. The second is a more practically attainable research objective for TrillionAI. Neither outcome is guaranteed.
+
+Combine multiple qualified AI models, specialized autonomous agents, original orchestration, persistent authorized engineering knowledge, deterministic computation, mathematical and formal verification, independent cybersecurity and controlled self-improvement.
+
+```mermaid
+flowchart TD
+  I[TrillionAI integrated intelligence]
+  I --> M[Multiple qualified models and specialized agents]
+  I --> K[Original architecture and persistent knowledge]
+  I --> T[Deterministic tools and formal verification]
+  I --> S[Independent cybersecurity and controlled improvement]
+  M --> V[Independent TestLab qualification]
+  K --> V
+  T --> V
+  S --> V
+  V --> O[Qualified intelligence and authorized execution]
+```
+
+Illustrative workflow: coordinate qualified models to engineer an application; verify specified properties with appropriate mathematical tools, independently test through TestLab, enforce security through TrillionOS-Security, observe operational performance through Observability, and retain authorized lessons for later improvements.
+
+| Objective | Feasibility assessment |
+|---|---|
+| Independent AI intelligence architecture | Achievable in principle |
+| Specialized proprietary models | Achievable with sufficient resources and qualification |
+| Outperforming ChatGPT on selected engineering tasks | Potentially achievable; requires independently reproducible evidence |
+| Reducing dependency on external AI providers | Gradually achievable |
+| Fully independent frontier-scale foundation models | Extremely resource-intensive |
+| Surpassing every existing AI system across all domains | Unproven and uncertain |
+
+Leading AI platforms already use many related approaches. Combining these components alone does not demonstrate superiority; compare then-current baselines on representative tasks, including correctness, security, task completion, latency, computing requirements and full cost. No measured superiority or completed capability is asserted.
+
+Continue Generation 1.0 completion, independent qualification and commercialization. Establish sustainable revenue, engineer Generation 2.0 privately only after the existing gates and explicit owner approval, and reinvest progressively into Generation 3.0 and beyond. No new standalone product, expenditure, procurement or current engineering scope change is authorized.
