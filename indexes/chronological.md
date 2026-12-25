@@ -27,4 +27,5 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-22 — [Floot MCP — AppForge and Universal Connect competitive benchmark](../expansions/floot-mcp-appforge-competitive-benchmark-2026-12-22.md)
 - 2026-12-22 — [Base44 — connected business knowledge and intelligence benchmark](../expansions/base44-business-knowledge-intelligence-benchmark-2026-12-22.md)
 - 2026-12-23 — [AI technology intelligence — 23 December 2026](../expansions/ai-technology-intelligence-2026-12-23.md)
+- 2026-12-26 — [TrillionAI — Independent Intelligence Architecture: Generation 2.0 and 3.0](../expansions/independent-intelligence-architecture-gen2-gen3-2026-12-26.md)
 - Undated / mixed — [Additional conversation-derived reminders](../expansions/additional-conversation-reminders.md)
