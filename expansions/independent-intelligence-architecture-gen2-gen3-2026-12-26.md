@@ -311,3 +311,147 @@ Illustrative workflow: coordinate qualified models to engineer an application; v
 Leading AI platforms already use many related approaches. Combining these components alone does not demonstrate superiority; compare then-current baselines on representative tasks, including correctness, security, task completion, latency, computing requirements and full cost. No measured superiority or completed capability is asserted.
 
 Continue Generation 1.0 completion, independent qualification and commercialization. Establish sustainable revenue, engineer Generation 2.0 privately only after the existing gates and explicit owner approval, and reinvest progressively into Generation 3.0 and beyond. No new standalone product, expenditure, procurement or current engineering scope change is authorized.
+
+## Consolidated private hardware, computing and hybrid device-farm strategy — 2026-12-26
+
+Status: LOCKED — deferred owner direction: use a high-performance liquid-cooled Linux desktop, a linked premium mobile laptop, and both complete Android/Apple mobile devices and modular smartphone motherboard cards. This is the hardware extension of the existing master intelligence blueprint, not a separate product, purchase order, engineering authorization, or active Generation 1.0 scope change. The public archive contains conceptual design and reference specifications only. Detailed private infrastructure design, compatibility, sourcing and approvals remain for activation.
+
+### A. Technological independence and physical infrastructure
+
+```mermaid
+flowchart TD
+  A[Level 1: use eligible external AI services] --> B[Level 2: own intelligence orchestration]
+  B --> C[Level 3: private local model inference]
+  C --> D[Level 4: specialized adapted and original models]
+  D --> E[Level 5: original foundation model research and infrastructure]
+```
+
+The initial physical laboratory supports our integrated intelligence architecture: AppForge engineering, existing ecosystem coordination, model routing, agent execution, private knowledge, deterministic reasoning, TestLab independent evaluation, separate security containment, Audit evidence and Observability. The network grows from affordable existing equipment to professional workstations, private model nodes, dedicated servers and distributed research capacity as revenue and qualification permit. No universal model superiority is assumed.
+
+### B. Integrated engineering workstation and mobile access
+
+```mermaid
+flowchart TD
+  L[Premium mobile workstation] <--> N[Authenticated encrypted private connection]
+  M[Authorized mobile monitoring] <--> N
+  N <--> W[Primary Linux AI and engineering workstation]
+  W <--> R[Authorized private repositories and model runtime]
+  W <--> H[Optional dedicated AI inference nodes]
+  W <--> S[Encrypted storage and separate backups]
+  W <--> T[Independent TestLab and security environments]
+  T <--> D[Android and Apple devices, board racks, emulators and simulators]
+  W <--> F[Future qualified compute cluster]
+```
+
+Primary Linux workstation: high-core-count workstation processor; expandable multi-GPU motherboard with suitable PCIe, memory and storage bandwidth; professional high-VRAM GPUs; ECC system memory; high-speed NVMe; reliable network; engineered cooling, power protection, storage encryption, access control, monitoring and backup. Candidate initial reference configuration: AMD Threadripper PRO class (9995WX example, 96 cores, 192 threads, eight memory channels, 128 PCIe 5.0 lanes); 256–512 GB ECC DDR5 RAM where workload and platform justify it; one or more professional GPU cards with 96 GB VRAM each (RTX PRO 6000 Blackwell example); 8–16 TB NVMe; 10 GbE; Ubuntu Linux; appropriate UPS. Do not treat these as a compatible validated bill of materials or a minimum purchasing commitment. Select then-current technology after confirming chassis, slots, bandwidth, drivers, power, thermal requirements, cost and intended workloads. A four-card configuration is a future workstation/server-class assessment, not a standard household PC prescription.
+
+Mobile workstation: premium laptop linked securely to the Linux desktop for remote engineering and authorized monitoring; consider a MacBook Pro because native Apple builds require compatible macOS/Xcode, or an appropriately supported Linux/Windows GPU laptop if local CUDA work takes precedence. Reference targets: 64–128 GB memory and 2–4 TB fast storage where supported, strong display/battery, hardware-backed identity, encrypted storage and suitable networking. RTX 5090 Laptop GPU example has 24 GB VRAM; laptop GPU is not equivalent to desktop GPU. Linux desktop remains the heavy compute node. Keep existing reliable hardware for lightweight monitoring, development, backup coordination or limited test workloads subject to qualification. No public credentials, access endpoints or actual topology are recorded.
+
+### C. CPU, GPU, memory, storage and GPU capacity
+
+CPU: compilation, formal tools, containers/VMs, parallel engineering and general compute. GPUs: AI inference, model adaptation, graphics, simulation and multimodal processing. System RAM: repositories, databases, workloads and approved CPU offload; VRAM: model weights and runtime memory. Storage: datasets, repositories, weights, checkpoints, evidence and reproducible archives. Network: authorized remote access and distributed scheduling. Cooling, electrical provisioning and UPS: sustained reliable operation with professionally assessed capacity, protection and servicing.
+
+Reference installed GPU memory (not a unified memory pool or achieved throughput):
+
+| Configuration | Installed VRAM |
+|---|---:|
+| 1 RTX 5090 desktop | 32 GB |
+| 2 RTX 5090 desktop | 64 GB |
+| 1 RTX PRO 6000 Blackwell | 96 GB |
+| 2 RTX PRO 6000 Blackwell | 192 GB |
+| 4 RTX PRO 6000 Blackwell | 384 GB |
+
+Compatible runtime sharding, communication bandwidth, model architecture and headroom determine whether memory can be used across cards. Professional ECC and capacity may be more useful for sustained AI work than gaming frame rates. GPU memory alone does not establish throughput, training capacity, concurrency or model quality.
+
+Illustrative raw model-weight memory in decimal GB, computed as billions of parameters multiplied by bits per parameter divided by eight:
+
+| Parameters | 4 bit | 8 bit | 16 bit |
+|---|---:|---:|---:|
+| 7B | 3.5 | 7 | 14 |
+| 14B | 7 | 14 | 28 |
+| 32B | 16 | 32 | 64 |
+| 70B | 35 | 70 | 140 |
+| 120B | 60 | 120 | 240 |
+| 200B | 100 | 200 | 400 |
+| 405B | 202.5 | 405 | 810 |
+
+These are raw weight estimates only. Quantization metadata, context/KV cache, activations, runtime overhead, training states, gradients, batching and actual device-memory units require additional capacity. Qualify exact models and performance separately, including precision effects and licensing. No claim that a particular model is guaranteed to run on a specified configuration.
+
+Potential local workloads: qualified multi-model inference and orchestration, specialized code/math models, original architecture experiments, licensed model fine-tuning, image/audio/video and 3D workloads, persistent knowledge, confidential engineering, model evaluation, TestLab integration, constrained simulation and independent verification. Frontier-scale pretraining remains a substantially larger undertaking.
+
+### D. Dedicated AI nodes and server growth
+
+```mermaid
+flowchart LR
+  A[Existing development hardware] --> B[Professional Linux and mobile workstations]
+  B --> C[Dedicated AI nodes and hybrid device farm]
+  C --> D[Private rack-mounted GPU servers and independent testing nodes]
+  D --> E[Distributed AI research cluster]
+```
+
+Reference dedicated desktop inference node: NVIDIA DGX Spark, manufacturer advertises 128 GB unified memory, certain models up to 200B parameters on one unit or 405B on a supported dual system. Actual precision, memory bandwidth, architecture, software and throughput must be verified. Evaluate as an additional node rather than automatic replacement for a high-performance development workstation.
+
+Reference enterprise system: NVIDIA DGX B200, eight B200 GPUs, 1,440 GB aggregate GPU memory, 2–4 TB host memory, manufacturer maximum system power approximately 14.3 kW. Enterprise servers require qualified facilities, network fabric, cooling, electrical infrastructure and operations. Neither a desktop nor a single multi-GPU enterprise server reproduces the largest frontier training clusters. Distributed infrastructure must be revenue-funded and qualified; no system is committed for purchase. Evaluate available technology at activation.
+
+### E. Owner-confirmed hybrid TestLab mobile device farm
+
+```mermaid
+flowchart TD
+  T[TestLab independent orchestration] <--> C[Authorized device scheduling, health and evidence]
+  C <--> A[Complete Android phones and tablets]
+  C <--> I[Complete iPhones and iPads]
+  C <--> B[Android smartphone motherboard cards and rack enclosures]
+  C <--> M[Mac and native Apple build/test systems]
+  C <--> E[Emulators and simulators]
+  C <--> V[VMs, containers, browsers and other qualified physical platforms]
+  C --> R[Traceable evidence with actual test modality and hardware configuration]
+```
+
+Owner decision: BOTH complete physical Android devices and iPhones/iPads, AND modular phone motherboard cards. Emulators and simulators remain complementary. The board-based nodes supplement rather than replace genuine complete devices. Preserve actual device testing, hardware diversity and independent qualification as existing TestLab principles.
+
+Board farm: research legitimately sourced actual smartphone mainboards in compact managed enclosures, with replaceable slots/cards only where the chosen enclosure supports them. Example vendor advertises 20-node Android motherboard enclosure, without individual screen, battery, camera or SIM slot, and approximate 100 W enclosure consumption; these are unverified vendor claims, not acceptance evidence. Verify actual board model, genuine stock firmware and supported OS versions, model diversity, origin, license/support status, Linux/authorized management compatibility, power, cooling, stable connectivity, repairability and isolation. No untrusted vendor control software or credentials; develop original management integration where appropriate. No assumption that iOS boards are interchangeable or equivalent to genuine complete Apple devices. No purchasing commitment or supplier endorsement.
+
+| Illustrative rack count | Nominal Android board nodes |
+|---:|---:|
+| 1 | 20 |
+| 3 | 60 |
+| 5 | 100 |
+| 10 | 200 |
+| 25 | 500 |
+| 50 | 1,000 |
+
+Counts are arithmetic assuming a qualified 20-node enclosure; usable simultaneous capacity requires qualification of controllers, network, power, cooling, scheduling and exact test workload. Do not assume hot-swapping, unrestricted throughput or complete phone equivalence.
+
+Complete Android and Apple devices are required for representative end-to-end testing, including camera, microphones, touch, accessibility, authentic display, sensors/GPS, radios and cellular connectivity, battery, NFC/Bluetooth where supported, thermal behavior, device lifecycle and vendor-specific functions. Device cards may support genuine Android application execution and parallel testing, but only claim coverage for hardware actually present and qualified. Emulators/simulators are cost-efficient for scalable functional and regression checks, not a substitute for full device release qualification. Dedicated Apple systems provide native build and test capability. Use legal, authorized OS and SDK configurations.
+
+### F. Universal TestLab physical and virtual infrastructure
+
+Include representative physical Android phones/tablets, Apple iPhones/iPads, modular board racks, macOS build/test hardware, Windows and Linux computers, approved ARM/x86-64 configurations, GPU-capable test nodes, isolated VMs and containers, browser testing, programmable network-condition testing, distinct security containment environments and independent verification infrastructure. Include controlled device power management and recovery, inventory/provisioning, OS versions, verified firmware, compatibility, test scheduling, device health, network/tenant isolation, evidence provenance, quotas, cleanup, accessibility, separate backup and artifact retention. Scale according to measured workload, not device counts alone. Keep unsafe/untrusted workloads isolated from the intelligence core, development credentials and production services; no customer production exposure.
+
+### G. Facility and operational cost
+
+Compute sizing must cover sustained average and peak power, electrical capacity, cooling, ventilation, noise, thermal behavior, network bandwidth, redundancy, UPS, monitoring, servicing, backups, access controls, and independent security boundaries. Electrical and facility installation requires competent professional assessment. A 600 W maximum GPU rating does not describe average workstation wall draw or total system demand. Example energy calculation: monthly kWh = average system kW × daily operating hours × days. At illustrative 1 kW, 8 hours/day, 30 days, and NZ$0.30/kWh, consumption is 240 kWh and energy cost NZ$72/month, excluding cooling, network, fixed charges and other expenses. The rate is not a verified tariff. Measure real energy, workload utilization and full cost per successful task against eligible external capacity.
+
+### H. Development and procurement roadmap
+
+- Stage 1: complete and commercialize Generation 1; preserve existing devices, tools and independent qualification. No current hardware procurement authorized.
+- Stage 2: establish professional Linux desktop and mobile workstation with secure connection when revenue permits; evaluate Mac mobile or separate native Apple build environment.
+- Stage 3: add dedicated AI inference nodes, qualified board racks and representative complete Android/Apple devices, private storage, backups and isolated independent testing.
+- Stage 4: fund dedicated commercial computing space and rack servers when actual demand, cost, security and facilities warrant.
+- Stage 5: progressively develop distributed research capacity and original specialized/foundation models under approved Generation 2/3 gates.
+
+Generation 1 remains the current priority. Preserve existing product separation, independent TestLab assurance, privacy and security. Generation 2 private first-commit engineering, IP clearance, sustainable funding, independent acceptance and explicit owner approval remain prerequisites. No expenditure, order, procurement, deployment, vendor relationship, new product or current scope expansion is authorized by this record.
+
+### I. Reference specifications for later revalidation
+
+- AMD Threadripper PRO 9995WX: https://www.amd.com/en/products/processors/workstations/ryzen-threadripper/9000-wx-series/amd-ryzen-threadripper-pro-9995wx.html
+- NVIDIA desktop RTX 5090: https://www.nvidia.com/en-au/geforce/graphics-cards/50-series/rtx-5090/
+- NVIDIA RTX PRO 6000 workstation: https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/
+- NVIDIA DGX Spark documentation: https://docs.nvidia.com/dgx/dgx-spark/hardware.html
+- NVIDIA DGX B200 documentation: https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html
+- NVIDIA laptop GPU family: https://www.nvidia.com/en-au/geforce/laptops/50-series/
+- Apple Xcode system requirements: https://developer.apple.com/xcode/system-requirements/
+- Apple release build testing: https://developer.apple.com/documentation/xcode/testing-a-release-build
+- Quantization reference: https://huggingface.co/docs/transformers/quantization/bitsandbytes
+
+These product examples were discussed in December 2026; revalidate specifications, licensing, firmware, availability, support, prices and compatibility at activation. No current quotations or independently measured results. Illustrations are adapted as source-controlled conceptual diagrams and tables rather than external photographs or interactive web widgets.
