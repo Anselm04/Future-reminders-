@@ -455,3 +455,39 @@ Generation 1 remains the current priority. Preserve existing product separation,
 - Quantization reference: https://huggingface.co/docs/transformers/quantization/bitsandbytes
 
 These product examples were discussed in December 2026; revalidate specifications, licensing, firmware, availability, support, prices and compatibility at activation. No current quotations or independently measured results. Illustrations are adapted as source-controlled conceptual diagrams and tables rather than external photographs or interactive web widgets.
+
+## Owner decision — revenue-funded incremental hardware investment (2026-12-26)
+
+Status: LOCKED — deferred strategic investment sequence, owner approved. This refines the hardware annex into three business-scale milestones; the technical sub-stages remain relevant. No purchase, expenditure, lease, facility commitment, financing or change to active Generation 1.0 work is authorized.
+
+**Home-scale first. Professional-scale second. Full-scale third.**
+
+1. **Home-scale:** Complete and independently qualify the existing software ecosystem end to end, commercialize and support it, and establish sustainable revenue. Upgrade computing incrementally to meet verified development, testing and operating demands: high-performance Linux workstation, linked premium laptop, secure private network, initial representative physical Android/iOS devices and qualified modular Android motherboard racks when justified, local AI experiments, protected storage and backups. Retain reliable existing hardware and eligible external infrastructure where appropriate. Do not prematurely move customer production workloads into a home lab; qualify hosting, availability, security and data protection separately.
+2. **Professional-scale:** Reinvest sustainable surplus revenue after operating reserves and obligations into a professional facility and measured hardware expansion. Add appropriate private AI servers, larger hybrid TestLab device farms, independent security and verification environments, network, power, cooling, storage, staff and operational resilience. Generation 2.0 private engineering remains dependent on the existing approval, IP, safety, qualification and funding gates.
+3. **Full-scale:** Progress only when revenue, utilization, demonstrable demand and independent facility/operational assessments justify expansion into distributed GPU clusters, dedicated research and compute facilities, advanced physical and virtual test infrastructure and proprietary model development. Generation 3.0 and later foundation-model research remain resource-dependent and independently qualified research objectives.
+
+```mermaid
+flowchart TD
+  A[Home-scale: complete, qualify and commercialize] --> R[Generate sustainable revenue]
+  R --> G{Verified demand, affordability and approval?}
+  G -->|Not yet| A
+  G -->|Yes| P[Professional-scale hardware and facility]
+  P --> S[Reinvest sustainable surplus revenue]
+  S --> H{Verified demand, capacity and approval?}
+  H -->|Not yet| P
+  H -->|Yes| F[Full-scale research and computing infrastructure]
+```
+
+```mermaid
+flowchart LR
+  E[Engineer software] --> Q[Independently verify and qualify]
+  Q --> L[Commercial launch and support]
+  L --> R[Generate sustainable revenue]
+  R --> U[Approve and upgrade infrastructure based on evidence]
+  U --> I[Improve capabilities]
+  I --> E
+```
+
+Permanent investment principles: hardware grows alongside demonstrated software capability and demand, not ahead of it; complete existing engineering and preserve qualifications; incremental modular purchases, reuse reliable equipment, protect capital and maintain reserves; compare full lifecycle self-hosting versus authorized external hosting; verify compatibility, operating costs, electrical and facility safety, privacy, production reliability and independent testing boundaries before each expansion; never treat a roadmap as spending authority. No fixed budget, supplier, timetable or procurement is committed here. The owner retains approval for expenditure and activation.
+
+Purpose: create a successful, sustainably financed business that can eventually fund increasingly independent intelligence and computing infrastructure, rather than build an expensive facility before commercial demand is established.
