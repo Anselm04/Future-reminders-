@@ -117,6 +117,8 @@ Stages are proposed decision points. Each division needs its own case. Pause exp
 
 ## Related records
 
+- [TrillionAI Group — Intergenerational Legacy and Succession Plan](trillionai-group-legacy-and-succession.md)
+
 - [Independent foundation review](https://github.com/Anselm04/Future-reminders-/issues/7)
 - [Wellness, nutrition and manufacturing](global-wellness-beauty-nutrition-and-china-commerce.md)
 - [Botanical and rongoā research](medicinal-botanical-collection-and-rongoa.md)
