@@ -29,4 +29,5 @@ All entries deferred. * Date refers to establishment of source register, not ind
 - 2026-12-23 — [AI technology intelligence — 23 December 2026](../expansions/ai-technology-intelligence-2026-12-23.md)
 - 2026-12-26 — [TrillionAI — Independent Intelligence Architecture: Generation 2.0 and 3.0](../expansions/independent-intelligence-architecture-gen2-gen3-2026-12-26.md)
 - 2026-12-28 — [TrillionAI Group — Essential Living Master Plan](../expansions/trillionai-group-essential-living-master-plan.md)
+- 2026-12-28 — [TrillionAI Group — Intergenerational Legacy and Succession Plan](../expansions/trillionai-group-legacy-and-succession.md)
 - Undated / mixed — [Additional conversation-derived reminders](../expansions/additional-conversation-reminders.md)
